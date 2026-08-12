@@ -1,0 +1,19 @@
+# This is a Declarative Automation Bundle definition for DABS_Exploration.
+# The Databricks extension requires databricks.yml configuration file.
+# See https://docs.databricks.com/dev-tools/bundles/index.html for documentation.
+
+bundle:
+  name: DABS_Exploration
+
+targets:
+  dev:
+    mode: development
+    default: true
+    workspace:
+      host: https://dbc-a2b5c81b-2204.cloud.databricks.com
+
+  ## Optionally, there could be 'staging' or 'prod' targets here.
+  #
+  # prod:
+  #   workspace:
+  #     host: https://dbc-a2b5c81b-2204.cloud.databricks.com
